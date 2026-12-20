@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# The content editor is a login page. Never index it.
+Disallow: /admin
+
+Sitemap: https://mason908493.github.io/ma-construction-site/sitemap-index.xml

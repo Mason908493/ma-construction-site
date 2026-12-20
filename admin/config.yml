@@ -1,0 +1,101 @@
+# Sveltia CMS configuration (Decap-compatible format).
+# Docs: https://sveltiacms.app/en/docs
+#
+# NOTE FOR FRED: this file DEFINES WHERE CONTENT LIVES. Either build the site to
+# match these folders, or change this file and the code together - not one alone.
+
+backend:
+  name: github
+  # TODO: point this at the repo that actually serves the live site.
+  repo: Mason908493/ma-construction-website-kit
+  branch: main
+  # The `github` backend needs a one-time OAuth helper. See README.md ->
+  # "Content editor" for the two ways to set that up.
+
+# Where uploaded photos are stored in the repo, and the public path used in pages.
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+# TODO: real domain, once Mason picks it.
+site_url: https://example.com
+display_url: https://example.com
+
+# "simple" = publish writes straight to the branch (fewer clicks, goes live fast).
+# Change to "editorial_workflow" if you want every change to go through a pull
+# request for review before it can go live.
+publish_mode: simple
+
+collections:
+  - name: pages
+    label: Pages
+    label_singular: Page
+    folder: src/content/pages
+    create: true
+    slug: "{{slug}}"
+    extension: mdx
+    format: frontmatter
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: description, label: Search description, widget: text, required: false }
+      - { name: draft, label: Draft, widget: boolean, default: true }
+      - { name: body, label: Page content, widget: markdown }
+
+  - name: services
+    label: Services
+    label_singular: Service
+    folder: src/content/services
+    create: true
+    slug: "{{slug}}"
+    extension: mdx
+    format: frontmatter
+    fields:
+      - { name: title, label: Service name, widget: string }
+      - { name: summary, label: One-line summary, widget: text }
+      - { name: order, label: Sort order, widget: number, default: 0, value_type: int }
+      - { name: body, label: Details, widget: markdown }
+
+  - name: projects
+    label: Projects
+    label_singular: Project
+    folder: src/content/projects
+    create: true
+    slug: "{{slug}}"
+    extension: mdx
+    format: frontmatter
+    fields:
+      - { name: title, label: Project name, widget: string }
+      - { name: city, label: City, widget: string, required: false }
+      - { name: scope, label: Scope of work, widget: string, required: false }
+      - { name: before, label: Before photo, widget: image, required: false }
+      - { name: after, label: After photo, widget: image, required: false }
+      - name: gallery
+        label: More photos
+        widget: list
+        required: false
+        field: { name: image, label: Photo, widget: image }
+      - { name: body, label: Notes, widget: markdown, required: false }
+
+  - name: settings
+    label: Site settings
+    files:
+      - name: business
+        label: Business details
+        file: src/content/settings/business.json
+        fields:
+          - { name: name, label: Business name, widget: string }
+          - { name: description, label: One-line description (shows in search results), widget: string }
+          - { name: phone, label: Phone, widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: serviceAreaBusiness, label: "Hide my street address (service-area business)", widget: boolean, default: true }
+          - { name: address, label: Street address (only published if the toggle above is OFF), widget: string, required: false }
+          - { name: city, label: City, widget: string }
+          - { name: state, label: State, widget: string }
+          - { name: zip, label: ZIP, widget: string }
+          - name: serviceAreas
+            label: Areas served
+            widget: list
+            required: false
+            field: { name: city, label: City, widget: string }
+          - { name: priceRange, label: "Price range (e.g. $$)", widget: string, required: false }
+          - { name: calendlyUrl, label: "Calendly booking link (leave blank to hide the booking button)", widget: string, required: false }
+          - { name: license, label: License number, widget: string, required: false }
