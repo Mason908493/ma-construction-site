@@ -335,3 +335,126 @@ FACEBOOK IMAGE-EMBEDDED:   any post whose image itself carries the retired name
 FAILED:                    anything you could not do, and the exact error
 ```
 
+---
+
+# Tasks 9 to 12 — the GOOGLE BUSINESS PROFILE
+
+Work in the same Chrome window. Go to **business.google.com** — Mason is signed in as
+`m.aconstructionserv1@gmail.com`. The profile is **M.A. Construction Services** and it is **already
+verified** (store code `03252169108805405410`, currently listed under "Austin, TX").
+
+**This is an existing profile. Do not create a new one.** A duplicate listing is worse than a missing
+one, and it is hard to undo. If you are asked to "Add business", **stop** — you are on the wrong
+screen.
+
+**There is no API for any of this.** Every change is made by hand in the browser. That is why it is
+in this prompt.
+
+## Task 9 — Fix the business name (do this first)
+
+The name currently reads **"M.A. Construction Servicies"**. The last word is **misspelled**.
+
+Change it to **`M.A. Construction Services`**. Nothing else in the field.
+
+**Google may require a name change to be reviewed**, and may ask for a document. If it does, take a
+screenshot of what it asks for and report it — do not upload a document, and do not fight it. If the
+change is refused, report the exact wording and move on.
+
+This is the single most important fix on the whole profile: the typo hurts search matching and reads
+as careless.
+
+## Task 10 — Fill in the profile
+
+Paste exactly what is below. Do not rewrite it, do not "improve" the wording.
+
+**About / description** — paste as one block:
+```
+M.A. Construction Services is a remodeling and site-work contractor based in Cedar Park, Texas. We do kitchens, bathrooms, decks, masonry and site work for homeowners in Cedar Park, Austin, Round Rock, Georgetown, Leander, Pflugerville, San Marcos and Buda. One crew handles the job from the first walk-through to the final clean-up. We frame, we finish, and we stay on it until it is right. Hours are Monday through Friday, 8:00 AM to 5:00 PM. Call 512-317-6125 to set up a walk-through and a written estimate.
+```
+
+**Categories** — primary **General Contractor**. Secondary: **Remodeler**, **Deck Builder**,
+**Masonry Contractor**. The primary category drives most local search, so it stays first.
+
+**Hours** — Monday to Friday **8:00 AM – 5:00 PM**. Saturday and Sunday **Closed**.
+
+**Service area** — enter these eight **city-level only**:
+`Cedar Park, TX` · `Austin, TX` · `Round Rock, TX` · `Georgetown, TX` · `Leander, TX` ·
+`Pflugerville, TX` · `San Marcos, TX` · `Buda, TX`
+**Do not add a street address to a service-area entry.**
+
+**Services** — add all fifteen, one line each exactly as written:
+```
+Kitchen Remodeling — Full kitchen tear-out and rebuild: cabinets, counters, flooring, lighting and plumbing.
+Bathroom Remodeling — Shower and tub replacement, tile, vanities, waterproofing and fixtures.
+Home Additions — Room additions and bump-outs framed, dried in and finished to match the house.
+Interior Remodeling — Walls, ceilings, flooring, trim and paint for single rooms or whole floors.
+Deck Building — New decks and covered patios, from footings and framing to railings and stairs.
+Deck Repair and Rebuild — Board replacement, railing repair, re-leveling and rot repair on existing decks.
+Masonry Work — Brick, block and stone for walls, columns, planters and veneer.
+Concrete Flatwork — Driveways, patios, walkways and slabs poured and finished.
+Site Work and Grading — Clearing, grading, drainage and dirt work to prep a lot before building.
+Retaining Walls — Block, stone and timber retaining walls built for drainage and load.
+Framing — Structural framing for additions, garages and remodels.
+Pergolas and Covered Patios — Wood and steel pergolas and patio covers built on site.
+Fencing — Wood and metal fence installation and replacement.
+Demolition and Haul-Off — Interior and exterior demo with debris removed from the property.
+Punch-List and Finish Work — Trim, caulk, hardware and final touch-ups to close out a job.
+```
+
+**Attributes** — set "locally owned" and "on-site services". **Skip anything that is not true.**
+
+**Messaging** — **leave it OFF.** Do not enable it.
+
+## Task 11 — The address, and the phone number
+
+**Address:** confirm it reads `1406 Vaughter Ln, Cedar Park, TX 78613`. The profile is currently
+listed under **"Austin, TX"** — the city should be **Cedar Park**.
+
+**Phone — DO NOT TOUCH.** The business line is **512-317-6125**, but a second number,
+**(512) 763-2391**, was given once and is **not confirmed**. Two different sessions were told two
+different numbers. **Do not add, change or remove any phone number.** Report the field as it stands
+and flag it — Mason resolves it himself.
+
+**Email:** confirm it is `m.aconstructionserv1@gmail.com`.
+
+## Task 12 — Photos and posts
+
+**Upload what exists; do not invent a photo.** Any photo you upload must be real job photography
+Mason already has. If you have none available, report that and skip — an empty gallery is better
+than a wrong one.
+
+**Do NOT use:** putting greens or turf golf shots, landscaping-only photos (planting, mowing, garden
+beds), stock images, other companies' work, anything showing a licence plate or a client's address,
+and any blurry, dark or sideways shot.
+
+**Delete from the profile** any existing image that shows a putting green or is landscaping-only —
+those are from the retired business.
+
+**Starter post** — if the Posts feature is available, publish the one below. It is real and it is
+true:
+```
+Deck season is here. We build new decks and repair old ones in Cedar Park, Leander and Round Rock. Call 512-317-6125 for a walk-through and a written estimate.
+```
+
+## Report
+
+Add a Google section to `~/Desktop/ig-cleanup/REPORT.md`:
+
+```
+GBP NAME:            changed / refused (with the exact wording Google gave)
+GBP DESCRIPTION:     pasted / not pasted
+GBP CATEGORIES:      list what is set now
+GBP HOURS:           set / not set
+GBP SERVICES:        how many of the 15 landed
+GBP SERVICE AREA:    the cities now listed
+GBP ADDRESS:         what it reads now
+GBP PHONE:           UNTOUCHED - what it currently reads, for Mason to confirm
+GBP PHOTOS:          uploaded / skipped + why ; and which landscaping images were removed
+GBP POST:            published / skipped
+FAILED:              anything you could not do, and the exact error
+```
+
+**The acceptance test for this section:** the profile no longer says "Servicies", the city reads
+Cedar Park, and there is no putting-green photo left on it.
+
+
