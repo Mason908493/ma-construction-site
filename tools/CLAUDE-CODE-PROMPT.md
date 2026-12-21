@@ -34,6 +34,29 @@ are restated below so you do not need it.
 - **Report honestly.** "Could not find Archive for the 15 Apr 2025 post" is a useful result. An
   invented success is not.
 
+## When something does not work — do not stall, do not improvise
+
+You will hit screens that do not look like they are described here. That is expected. Handle it
+this way, in order:
+
+1. **Try the stated route once.** If the Archive option is not where it says, look for it under the
+   post's `⋯` menu, then under an edit control on the post itself.
+2. **If you still cannot find it, do NOT guess and do NOT substitute.** Do not use Delete in place
+   of Archive. Do not edit a caption you were told to leave alone. Do not archive a post that is on
+   the keep list. A wrong change to a live account is much worse than a change not made.
+3. **Move to the next task** and finish everything you *can* do. One blocked post does not stop the
+   other nine.
+4. **Record it** in the report under FAILED, with the exact screen, the exact wording on it, and
+   what you tried. That is a real result and it is useful.
+5. **Screenshot the screen you are stuck on** even when you cannot proceed. The screenshot is how
+   someone else diagnoses it without re-walking the whole thing.
+
+**Never invent a success.** If a caption did not save, say it did not save. If a post is still on
+the grid, say it is still there. The report's whole value is that a claim in it can be trusted.
+
+**If the Chrome window is not logged in, or shows a login page, or a password prompt: STOP.** Report
+it and stop. Never enter credentials, never accept one, never ask for one.
+
 ## Task 1 — Archive these eleven posts
 
 ⚠️ **Eleven, not three.** The audit's verdict is that eleven posts come off the grid (the eleven
